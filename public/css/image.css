@@ -1,0 +1,21 @@
+.crop-container {
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+#image-preview {
+    display: block;
+    max-width: 100%;
+}
+
+.hidden {
+    display: none;
+}
+
+.btn-crop {
+    background: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}

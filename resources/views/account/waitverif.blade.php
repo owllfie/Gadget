@@ -1,0 +1,1 @@
+<h1>Check Your Email Inbox for Verification</h1>

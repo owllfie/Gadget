@@ -1,0 +1,78 @@
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  inset: 0;
+  background-color: #222;
+  transition: opacity 0.3s ease;
+}
+
+.modal.show {
+  display: flex;
+  opacity: 1;
+}
+
+.modal.show .modal-content {
+  animation: zoomIn 0.4s ease forwards;
+}
+
+.modal-content {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  width: auto;
+  max-width: 300px;
+  text-align: center;
+  box-shadow: #333;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%)scale(0.9);
+  transition: transform 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  animation: zoomIn 0.4s ease forwards;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: translate(-50%, -50%) scale(0.5);
+    opacity: 0;
+  }
+
+  to {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer !important;
+  display: inline-block;
+  user-select: none;
+}
+
+.close-button:hover,
+.close-button:focus {
+  color: black;
+  text-decoration: none;
+}
+
+.step {
+  border-radius: 0;
+  background-color: transparent;
+  width: auto;
+  padding: 0;
+  display: none;
+}
+
+.step.active {
+  display: block;
+}
+
+.g-recaptcha-bubble-veneer {
+    z-index: 999999 !important;
+}
